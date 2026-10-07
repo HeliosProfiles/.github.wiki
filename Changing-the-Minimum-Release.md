@@ -21,5 +21,7 @@ env:
 1. Change the value of `MINHELIOSRELEASE`
 1. Commit and Push
 1. The next automatic or manual package build using the CreateHelios16 Action Workflow will have the new minimum release.
+
+[!WARNING] do not alter the indentation of the existing code in the YAML file. 
  
 
